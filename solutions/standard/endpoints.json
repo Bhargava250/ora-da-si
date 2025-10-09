@@ -1,9 +1,0 @@
-{
-  "IBMCLOUD_API_BASE": "test.cloud.ibm.com",
-  "IBMCLOUD_API_ENDPOINT": "https://test.cloud.ibm.com",
-  "IBMCLOUD_IAM_API_ENDPOINT": "https://iam.test.cloud.ibm.com",
-  "IBMCLOUD_POWER_API_ENDPOINT": "dal.power-iaas.test.cloud.ibm.com",
-  "IBMCLOUD_ACCOUNT_MANAGEMENT_API_ENDPOINT": "test.cloud.ibm.com",
-  "IBMCLOUD_USER_MANAGEMENT_ENDPOINT": "test.cloud.ibm.com",
-  "IBMCLOUD_PI_API_ENDPOINT": "dal.power-iaas.test.cloud.ibm.com"
-}

@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-
+set -x
 #Set up input variables for downloading files from COS
 usage="ibmcloud_cos.sh  [-i cos api key] [-h]
 Download Objects from Ibmcloud COS
@@ -42,6 +42,7 @@ export IBMCOS_BUCKET="${cos_bucket_name}"
 export COS_FOLDER_NAME="${cos_dir_name}"
 export DOWNLOAD_DIRECTORY="${download_dir_path}"
 
+env
 # Install IBM Cloud CLI
 curl -fsSL https://clis.cloud.ibm.com/install/linux | sh
 ibmcloud config --check-version false
